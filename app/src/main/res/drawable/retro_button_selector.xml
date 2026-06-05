@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Estado cuando se presiona -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="#A0FF00FF" /> <!-- Glow magenta muy intenso -->
+                </shape>
+            </item>
+            <item android:bottom="4dp" android:left="4dp" android:right="4dp" android:top="4dp">
+                <shape android:shape="oval">
+                    <stroke android:width="6dp" android:color="#FFFFFF" />
+                    <solid android:color="#5A009D" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Estado normal -->
+    <item>
+        <layer-list>
+            <!-- Resplandor base -->
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="#50FF00FF" />
+                </shape>
+            </item>
+            <!-- Borde Neón con profundidad -->
+            <item android:bottom="4dp" android:left="4dp" android:right="4dp" android:top="4dp">
+                <shape android:shape="oval">
+                    <stroke android:width="4dp" android:color="#00FFFF" />
+                    <solid android:color="#1A0033" /> <!-- Fondo casi negro para contraste -->
+                </shape>
+            </item>
+            <!-- Gradiente central circular para efecto 3D retro -->
+            <item android:bottom="12dp" android:left="12dp" android:right="12dp" android:top="12dp">
+                <shape android:shape="oval">
+                    <gradient
+                        android:type="radial"
+                        android:gradientRadius="60dp"
+                        android:startColor="#FF00FF"
+                        android:endColor="#8A2BE2" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>
