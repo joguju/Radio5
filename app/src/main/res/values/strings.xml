@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Radio Joselines</string>
+    <string name="radio_title">Radio Joselines</string>
+    <string name="transmission">Transmisión en vivo</string>
+    <string name="live">EN VIVO</string>
+    <string name="play_button">Reproducir</string>
+    <string name="pause_button">Pausar</string>
+    <string name="volume_label">Volumen</string>
+    <string name="live_broadcasting">La radio se cenizaautomáticamente</string>
+</resources>
